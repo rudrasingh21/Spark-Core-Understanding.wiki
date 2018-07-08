@@ -28,7 +28,7 @@ lRDD = sc.parallelize(l)
 type(lRDD)
 <class 'pyspark.rdd.RDD'>
 
-**Take data from local file and create collection of local data , convert it into RDD:-**
+**-----Take data from local file and create collection of local data , convert it into RDD-----**
 
 productsRAW = open("/root/data/retail_db/products/products.txt").read().splitlines()
 
@@ -40,7 +40,7 @@ products_RDD = sc.parallelize(productsRAW)
 type(products_RDD)
 <class 'pyspark.rdd.RDD'>
 
-**Now we can perform below given tasks on RDD:-**
+**----------Now we can perform below given tasks on RDD----------**
 
 products_RDD.first()
 
@@ -48,7 +48,7 @@ products_RDD.take(100)
 
 products_RDD.count()
 
-**NOTE:- Final Result Will be:- **
+**NOTE:-------- Final Result Will be:--------- **
 
 		Only use of .read() will split records like:-
 		
