@@ -1,0 +1,1 @@
+[From Yahoo - Apple Data](https://finance.yahoo.com/quote/AAPL/history?p=AAPL)
